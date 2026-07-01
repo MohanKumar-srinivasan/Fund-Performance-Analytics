@@ -1,0 +1,41 @@
+amfi_code,fund_house,scheme_name,category,sub_category,plan,launch_date,benchmark,expense_ratio_pct,exit_load_pct,fund_manager,risk_category,sebi_category_code
+125497,SBI Mutual Fund,SBI Large Cap Fund - Direct Plan,Equity,Large Cap,Direct,2008-04-01,Nifty 50 TRI,0.44,0.25,R. Srinivasan,Moderate,EC01
+100001,ICICI Prudential Mutual Fund,ICICI Prudential Mid Cap Fund - Regular Plan,Equity,Mid Cap,Regular,2009-04-01,Nifty Midcap 150 TRI,2.06,1.0,Sankaran Naren,Very High,EC02
+100002,HDFC Mutual Fund,HDFC Small Cap Fund - Direct Plan,Equity,Small Cap,Direct,2010-04-01,BSE SmallCap TRI,1.27,0.0,Prashant Jain,Low,EC03
+100003,Nippon India Mutual Fund,Nippon India Liquid Fund - Regular Plan,Debt,Liquid,Regular,2011-04-01,CRISIL Liquid Fund Index,1.05,0.0,Sailesh Raj Bhan,High,DC01
+100004,Kotak Mahindra Mutual Fund,Kotak Mahindra Aggressive Hybrid Fund - Direct Plan,Hybrid,Aggressive Hybrid,Direct,2012-04-01,CRISIL Hybrid 35+65,1.52,1.0,Harsha Upadhyaya,Moderate,HC01
+100005,Aditya Birla Sun Life Mutual Fund,Aditya Birla Sun Life Large Cap Fund - Regular Plan,Equity,Large Cap,Regular,2013-04-01,Nifty 50 TRI,1.01,1.0,A. Balasubramanian,Moderate,EC01
+100006,Axis Mutual Fund,Axis Mid Cap Fund - Direct Plan,Equity,Mid Cap,Direct,2014-04-01,Nifty Midcap 150 TRI,1.94,0.0,Jinesh Gopani,Moderate,EC02
+100007,UTI Mutual Fund,UTI Small Cap Fund - Regular Plan,Equity,Small Cap,Regular,2015-04-01,BSE SmallCap TRI,1.97,1.0,Vetri Subramaniam,Low,EC03
+100008,Mirae Asset Mutual Fund,Mirae Asset Gilt Fund - Direct Plan,Debt,Gilt,Direct,2016-04-01,CRISIL Gilt Index,1.38,0.0,Neelesh Surana,Very High,DC03
+100009,DSP Mutual Fund,DSP Balanced Advantage Fund - Regular Plan,Hybrid,Balanced Advantage,Regular,2017-04-01,Nifty 50 Hybrid Composite,0.61,0.5,Vinit Sambre,Very High,HC02
+100010,SBI Mutual Fund,SBI Large Cap Fund - Direct Plan,Equity,Large Cap,Direct,2018-04-01,Nifty 50 TRI,0.54,1.0,R. Srinivasan,Moderate,EC01
+100011,ICICI Prudential Mutual Fund,ICICI Prudential Mid Cap Fund - Regular Plan,Equity,Mid Cap,Regular,2019-04-01,Nifty Midcap 150 TRI,0.94,0.25,Sankaran Naren,High,EC02
+100012,HDFC Mutual Fund,HDFC Small Cap Fund - Direct Plan,Equity,Small Cap,Direct,2020-04-01,BSE SmallCap TRI,0.67,0.25,Prashant Jain,High,EC03
+100013,Nippon India Mutual Fund,Nippon India Corporate Bond Fund - Regular Plan,Debt,Corporate Bond,Regular,2021-04-01,CRISIL Corp Bond Index,2.01,1.0,Sailesh Raj Bhan,Moderate,DC02
+100014,Kotak Mahindra Mutual Fund,Kotak Mahindra Aggressive Hybrid Fund - Direct Plan,Hybrid,Aggressive Hybrid,Direct,2022-04-01,CRISIL Hybrid 35+65,1.81,0.25,Harsha Upadhyaya,Very High,HC01
+100015,Aditya Birla Sun Life Mutual Fund,Aditya Birla Sun Life Large Cap Fund - Regular Plan,Equity,Large Cap,Regular,2008-04-01,Nifty 50 TRI,0.62,0.0,A. Balasubramanian,Moderate,EC01
+100016,Axis Mutual Fund,Axis Mid Cap Fund - Direct Plan,Equity,Mid Cap,Direct,2009-04-01,Nifty Midcap 150 TRI,1.12,1.0,Jinesh Gopani,Moderate,EC02
+100017,UTI Mutual Fund,UTI Small Cap Fund - Regular Plan,Equity,Small Cap,Regular,2010-04-01,BSE SmallCap TRI,0.81,1.0,Vetri Subramaniam,High,EC03
+100018,Mirae Asset Mutual Fund,Mirae Asset Liquid Fund - Direct Plan,Debt,Liquid,Direct,2011-04-01,CRISIL Liquid Fund Index,1.59,0.5,Neelesh Surana,Very High,DC01
+100019,DSP Mutual Fund,DSP Balanced Advantage Fund - Regular Plan,Hybrid,Balanced Advantage,Regular,2012-04-01,Nifty 50 Hybrid Composite,1.73,0.25,Vinit Sambre,High,HC02
+100020,SBI Mutual Fund,SBI Large Cap Fund - Direct Plan,Equity,Large Cap,Direct,2013-04-01,Nifty 50 TRI,1.06,0.5,R. Srinivasan,High,EC01
+100021,ICICI Prudential Mutual Fund,ICICI Prudential Mid Cap Fund - Regular Plan,Equity,Mid Cap,Regular,2014-04-01,Nifty Midcap 150 TRI,1.48,1.0,Sankaran Naren,High,EC02
+100022,HDFC Mutual Fund,HDFC Small Cap Fund - Direct Plan,Equity,Small Cap,Direct,2015-04-01,BSE SmallCap TRI,0.3,0.25,Prashant Jain,High,EC03
+100023,Nippon India Mutual Fund,Nippon India Gilt Fund - Regular Plan,Debt,Gilt,Regular,2016-04-01,CRISIL Gilt Index,1.71,1.0,Sailesh Raj Bhan,High,DC03
+100024,Kotak Mahindra Mutual Fund,Kotak Mahindra Aggressive Hybrid Fund - Direct Plan,Hybrid,Aggressive Hybrid,Direct,2017-04-01,CRISIL Hybrid 35+65,2.02,0.25,Harsha Upadhyaya,Very High,HC01
+100025,Aditya Birla Sun Life Mutual Fund,Aditya Birla Sun Life Large Cap Fund - Regular Plan,Equity,Large Cap,Regular,2018-04-01,Nifty 50 TRI,0.58,0.0,A. Balasubramanian,High,EC01
+100026,Axis Mutual Fund,Axis Mid Cap Fund - Direct Plan,Equity,Mid Cap,Direct,2019-04-01,Nifty Midcap 150 TRI,0.72,0.5,Jinesh Gopani,Moderate,EC02
+100027,UTI Mutual Fund,UTI Small Cap Fund - Regular Plan,Equity,Small Cap,Regular,2020-04-01,BSE SmallCap TRI,1.11,0.25,Vetri Subramaniam,High,EC03
+100028,Mirae Asset Mutual Fund,Mirae Asset Corporate Bond Fund - Direct Plan,Debt,Corporate Bond,Direct,2021-04-01,CRISIL Corp Bond Index,1.81,0.0,Neelesh Surana,High,DC02
+100029,DSP Mutual Fund,DSP Balanced Advantage Fund - Regular Plan,Hybrid,Balanced Advantage,Regular,2022-04-01,Nifty 50 Hybrid Composite,0.37,0.5,Vinit Sambre,High,HC02
+100030,SBI Mutual Fund,SBI Large Cap Fund - Direct Plan,Equity,Large Cap,Direct,2008-04-01,Nifty 50 TRI,1.17,0.0,R. Srinivasan,High,EC01
+100031,ICICI Prudential Mutual Fund,ICICI Prudential Mid Cap Fund - Regular Plan,Equity,Mid Cap,Regular,2009-04-01,Nifty Midcap 150 TRI,1.2,1.0,Sankaran Naren,Moderate,EC02
+100032,HDFC Mutual Fund,HDFC Small Cap Fund - Direct Plan,Equity,Small Cap,Direct,2010-04-01,BSE SmallCap TRI,0.6,0.25,Prashant Jain,Moderate,EC03
+100033,Nippon India Mutual Fund,Nippon India Liquid Fund - Regular Plan,Debt,Liquid,Regular,2011-04-01,CRISIL Liquid Fund Index,1.24,0.5,Sailesh Raj Bhan,High,DC01
+100034,Kotak Mahindra Mutual Fund,Kotak Mahindra Aggressive Hybrid Fund - Direct Plan,Hybrid,Aggressive Hybrid,Direct,2012-04-01,CRISIL Hybrid 35+65,1.24,0.0,Harsha Upadhyaya,High,HC01
+100035,Aditya Birla Sun Life Mutual Fund,Aditya Birla Sun Life Large Cap Fund - Regular Plan,Equity,Large Cap,Regular,2013-04-01,Nifty 50 TRI,1.2,0.0,A. Balasubramanian,High,EC01
+100036,Axis Mutual Fund,Axis Mid Cap Fund - Direct Plan,Equity,Mid Cap,Direct,2014-04-01,Nifty Midcap 150 TRI,1.74,0.25,Jinesh Gopani,Moderate,EC02
+100037,UTI Mutual Fund,UTI Small Cap Fund - Regular Plan,Equity,Small Cap,Regular,2015-04-01,BSE SmallCap TRI,0.97,0.0,Vetri Subramaniam,Moderate,EC03
+100038,Mirae Asset Mutual Fund,Mirae Asset Gilt Fund - Direct Plan,Debt,Gilt,Direct,2016-04-01,CRISIL Gilt Index,1.16,1.0,Neelesh Surana,Moderate,DC03
+100039,DSP Mutual Fund,DSP Balanced Advantage Fund - Regular Plan,Hybrid,Balanced Advantage,Regular,2017-04-01,Nifty 50 Hybrid Composite,1.81,0.0,Vinit Sambre,High,HC02

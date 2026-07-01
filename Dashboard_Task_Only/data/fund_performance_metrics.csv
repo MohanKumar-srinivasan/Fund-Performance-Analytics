@@ -1,0 +1,41 @@
+amfi_code,as_of_date,return_1yr_pct,return_3yr_pct,return_5yr_pct,sharpe_ratio,sortino_ratio,alpha_pct,beta,max_drawdown_pct,std_dev_pct,fund_house,category,category
+125497,2025-12-31,-19.42,-3.38,5.0,-0.04,0.66,-31.26,0.82,-23.75,14.69,SBI Mutual Fund,Equity,Equity
+100001,2025-12-31,21.37,16.51,7.72,0.14,0.85,8.3,1.01,-24.51,18.14,ICICI Prudential Mutual Fund,Equity,Equity
+100002,2025-12-31,29.36,6.1,15.01,0.59,1.7,17.81,0.78,-19.15,14.61,HDFC Mutual Fund,Equity,Equity
+100003,2025-12-31,9.77,5.08,5.43,-0.21,1.83,0.64,0.41,-7.58,5.11,Nippon India Mutual Fund,Debt,Debt
+100004,2025-12-31,15.45,8.63,10.84,0.36,1.37,6.4,0.39,-17.44,12.75,Kotak Mahindra Mutual Fund,Hybrid,Hybrid
+100005,2025-12-31,49.85,19.67,23.01,0.9,2.16,37.1,0.96,-27.93,17.61,Aditya Birla Sun Life Mutual Fund,Equity,Equity
+100006,2025-12-31,-4.34,1.12,-7.15,-0.46,-0.31,-15.85,0.77,-56.18,23.93,Axis Mutual Fund,Equity,Equity
+100007,2025-12-31,19.25,19.41,16.85,0.62,1.68,6.59,0.95,-18.44,17.06,UTI Mutual Fund,Equity,Equity
+100008,2025-12-31,8.23,9.66,9.74,0.64,3.52,-0.39,0.32,-3.22,4.56,Mirae Asset Mutual Fund,Debt,Debt
+100009,2025-12-31,22.31,14.22,12.07,0.52,1.9,13.79,0.31,-13.95,10.49,DSP Mutual Fund,Hybrid,Hybrid
+100010,2025-12-31,16.12,-4.9,-1.63,-0.45,-0.05,2.99,1.02,-37.17,15.56,SBI Mutual Fund,Equity,Equity
+100011,2025-12-31,42.14,14.47,11.84,0.35,1.19,29.6,0.93,-35.87,18.48,ICICI Prudential Mutual Fund,Equity,Equity
+100012,2025-12-31,8.42,-1.96,15.91,0.51,1.36,-5.47,1.14,-29.1,20.4,HDFC Mutual Fund,Equity,Equity
+100013,2025-12-31,4.17,8.89,6.77,0.06,1.19,-5.01,0.41,-14.85,9.96,Nippon India Mutual Fund,Debt,Debt
+100014,2025-12-31,16.05,15.33,14.24,3.36,12.36,7.73,0.28,-0.66,2.03,Kotak Mahindra Mutual Fund,Hybrid,Hybrid
+100015,2025-12-31,26.75,32.96,27.29,1.33,3.0,15.15,0.79,-11.25,14.03,Aditya Birla Sun Life Mutual Fund,Equity,Equity
+100016,2025-12-31,65.35,21.09,19.18,0.7,1.77,53.97,0.75,-25.8,18.29,Axis Mutual Fund,Equity,Equity
+100017,2025-12-31,26.27,24.95,15.35,0.6,1.84,12.89,1.06,-27.26,14.7,UTI Mutual Fund,Equity,Equity
+100018,2025-12-31,19.72,12.03,11.33,0.74,3.21,9.37,0.59,-5.15,6.01,Mirae Asset Mutual Fund,Debt,Debt
+100019,2025-12-31,-3.47,-6.07,-2.19,-0.78,-0.27,-13.42,0.53,-31.28,10.41,DSP Mutual Fund,Hybrid,Hybrid
+100020,2025-12-31,21.4,15.7,8.52,0.18,0.92,8.42,1.0,-22.8,17.24,SBI Mutual Fund,Equity,Equity
+100021,2025-12-31,2.28,13.99,9.92,0.28,1.32,-10.44,0.96,-11.75,13.72,ICICI Prudential Mutual Fund,Equity,Equity
+100022,2025-12-31,3.11,-9.56,-2.33,-0.46,-0.1,-11.07,1.18,-32.66,16.45,HDFC Mutual Fund,Equity,Equity
+100023,2025-12-31,9.18,7.62,8.15,0.26,2.34,-0.9,0.55,-6.13,5.71,Nippon India Mutual Fund,Debt,Debt
+100024,2025-12-31,11.27,5.37,6.86,0.06,1.38,2.98,0.27,-10.97,8.8,Kotak Mahindra Mutual Fund,Hybrid,Hybrid
+100025,2025-12-31,4.39,1.44,0.67,-0.24,0.22,-8.63,1.0,-38.3,17.93,Aditya Birla Sun Life Mutual Fund,Equity,Equity
+100026,2025-12-31,20.64,22.79,17.29,0.6,1.53,8.4,0.88,-21.51,18.78,Axis Mutual Fund,Equity,Equity
+100027,2025-12-31,60.33,27.46,25.54,1.05,2.45,47.6,0.96,-15.34,16.87,UTI Mutual Fund,Equity,Equity
+100028,2025-12-31,6.39,5.01,4.9,-0.63,3.14,-2.28,0.33,-2.49,2.65,Mirae Asset Mutual Fund,Debt,Debt
+100029,2025-12-31,3.58,-0.92,6.05,-0.04,1.28,-4.23,0.2,-12.22,8.03,DSP Mutual Fund,Hybrid,Hybrid
+100030,2025-12-31,-2.3,12.9,19.73,0.69,1.68,-15.37,1.01,-26.51,19.22,SBI Mutual Fund,Equity,Equity
+100031,2025-12-31,38.7,22.81,19.21,0.86,2.17,26.46,0.88,-13.23,14.02,ICICI Prudential Mutual Fund,Equity,Equity
+100032,2025-12-31,14.19,15.32,17.77,0.7,2.01,0.1,1.17,-17.63,16.01,HDFC Mutual Fund,Equity,Equity
+100033,2025-12-31,10.41,7.71,6.58,-0.01,2.62,0.79,0.48,-4.2,4.24,Nippon India Mutual Fund,Debt,Debt
+100034,2025-12-31,19.81,15.68,17.79,0.76,2.08,11.19,0.33,-17.5,14.3,Kotak Mahindra Mutual Fund,Hybrid,Hybrid
+100035,2025-12-31,-1.44,5.82,1.76,-0.11,0.31,-13.08,0.79,-30.62,21.78,Aditya Birla Sun Life Mutual Fund,Equity,Equity
+100036,2025-12-31,-24.15,-3.46,2.53,-0.1,0.38,-38.14,1.15,-27.67,20.06,Axis Mutual Fund,Equity,Equity
+100037,2025-12-31,12.23,17.09,13.75,0.55,1.79,0.51,0.8,-12.16,13.31,UTI Mutual Fund,Equity,Equity
+100038,2025-12-31,0.52,-0.11,-0.83,-3.05,-0.57,-8.19,0.34,-6.96,2.4,Mirae Asset Mutual Fund,Debt,Debt
+100039,2025-12-31,3.88,9.76,11.94,0.55,1.99,-5.49,0.44,-8.7,9.61,DSP Mutual Fund,Hybrid,Hybrid
